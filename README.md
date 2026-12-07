@@ -2,6 +2,10 @@
 
 # Laravel Go ConvertKit
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-convertkit?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-convertkit/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-convertkit/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-convertkit/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-convertkit?style=flat-square)](LICENSE.md)
+
 ConvertKit (Kit) API v3 client for [Laravel for Go](https://go.laravel.com): subscribers, forms, sequences, tags and broadcasts.
 
 Go port of [jeffersongoncalves/laravel-convertkit](https://github.com/jeffersongoncalves/laravel-convertkit). A refused call is a `*convertkit.APIError` (the body's `message` or `error_message`, the status and the whole body); calling an endpoint whose key or secret isn't configured is a `*convertkit.ArgumentError` and sends nothing.
